@@ -8,7 +8,7 @@
   var c=document.querySelector('.stage-count');
   var p=document.getElementById('stage-prev'),n=document.getElementById('stage-next'),pl=document.getElementById('stage-play');
   var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var i=0,last=f.length-1,user=false,over=false,focus=false,seen=false,off=calm,timer,settle;
+  var i=0,last=f.length-1,user=false,over=false,focus=false,seen=false,off=false,timer,settle;
   function left(k){return f[k].offsetLeft-f[0].offsetLeft}
   function max(){return t.scrollWidth-t.clientWidth}
   function yakin(){for(var k=i-1;k<i+6;k++){var e=f[(k+f.length)%f.length];e.querySelector('img').loading='eager'}}
