@@ -12,7 +12,7 @@
   function left(k){return f[k].offsetLeft-f[0].offsetLeft}
   function max(){return t.scrollWidth-t.clientWidth}
   function yakin(){for(var k=i-1;k<i+6;k++){var e=f[(k+f.length)%f.length];e.querySelector('img').loading='eager'}}
-  function paint(){yakin();c.textContent=(i+1)+' / '+f.length;pl.textContent=off?'▶':'❚❚';pl.setAttribute('aria-label',off?'Oynat':'Duraklat')}
+  function paint(){yakin();c.textContent=(i+1)+' / '+f.length;pl.textContent=off?'▶':'❚❚';pl.setAttribute('aria-label',document.documentElement.lang==='en'?(off?'Play':'Pause'):(off?'Oynat':'Duraklat'))}
   function show(k){user=false;i=left(k)>=max()-2?last:k;t.scrollTo({left:left(k),behavior:calm?'auto':'smooth'});paint()}
   function next(){show(i>=last?0:i+1)}
   function prev(){
@@ -41,5 +41,6 @@
   },120)});
   document.addEventListener('visibilitychange',arm);
   new IntersectionObserver(function(e){seen=e[0].isIntersecting;arm()},{threshold:.2}).observe(t);
+  document.addEventListener('dil',paint);
   paint();
 })();
