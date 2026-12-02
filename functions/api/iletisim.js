@@ -64,8 +64,7 @@ export async function onRequestPost({ request, env }) {
   try { res = r ? await r.json() : {}; } catch (e) {}
   if (!r || !r.ok || !res.success) {
     console.log('email error', r && r.status, JSON.stringify(res.errors || []));
-    const kod = (res.errors || []).map(e => e.code).join(',') || (r ? 'http' + r.status : 'ag');
-    return json({ ok: false, error: 'gonderim', kod: kod }, 502);
+    return json({ ok: false, error: 'gonderim' }, 502);
   }
   return json({ ok: true });
 }
