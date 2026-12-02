@@ -14,7 +14,7 @@
     d.set('dil',document.documentElement.lang==='en'?'en':'tr');
     btn.disabled=true;st.textContent=t('bekle');st.className='form-durum';
     fetch(f.action,{method:'POST',body:d}).then(function(r){return r.json().catch(function(){return{}})}).then(function(j){
-      if(j.ok){show('ok',true);f.reset()}else{show(j.error&&M.tr[j.error]?j.error:'gonderim')}
+      if(j.ok){show('ok',true);f.reset()}else{show(j.error&&M.tr[j.error]?j.error:'gonderim');if(j.kod)st.textContent+=' ('+j.kod+')'}
     }).catch(function(){show('gonderim')}).then(function(){
       btn.disabled=false;if(window.turnstile)try{turnstile.reset()}catch(e){}
     });
