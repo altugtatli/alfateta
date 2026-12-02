@@ -220,3 +220,27 @@ nav::-webkit-scrollbar{display:none}
 .privacy-note{margin:48px 0 0;color:var(--fg55);font-size:14px;max-width:70ch}
 footer a{color:var(--fg55)}
 footer a:hover{color:var(--fg)}
+.posts{display:grid;grid-template-columns:1fr 1fr;gap:56px 48px}
+.posts a{text-decoration:none;min-width:0}
+.posts img,.post figure img{display:block;width:100%;height:auto}
+.posts img{aspect-ratio:4/3;object-fit:cover;object-position:50% 45%}
+.posts h3{font:400 clamp(21px,2.4vw,28px)/1.3 var(--sans);margin:22px 0 8px}
+.posts p{margin:0 0 10px;color:var(--fg55)}
+.posts span,.post-meta{color:var(--fg30);font-size:14px}
+.posts a:hover h3{color:var(--blue)}
+.post-meta{margin:22px 0 0}
+.post{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+.post figure{margin:0;position:sticky;top:112px}
+.post-body{max-width:62ch}
+.post-body p,.post-body li{color:var(--fg55)}
+.post-body p{margin:0 0 20px}
+.post-body>p:first-child{color:var(--fg);font:300 clamp(20px,2.2vw,25px)/1.5 var(--sans)}
+.post-body h2{font:400 24px/1.3 var(--sans);margin:44px 0 14px}
+.post-body ul{margin:0 0 20px;padding-left:20px}
+.post-body li{margin-bottom:10px}
+.post-body b{font-weight:500;color:var(--fg)}
+.ask{margin-top:48px;padding:28px 28px 18px;border:1px solid var(--line);border-left:2px solid var(--blue)}
+.ask h2{margin-top:0}
+.post-body .post-end{margin:36px 0 0}
+.post-end .more{white-space:normal}
+@media (max-width:800px){.posts,.post{grid-template-columns:1fr}.post{gap:40px}.post figure{position:static}}
