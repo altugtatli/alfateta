@@ -263,3 +263,26 @@ footer a:hover{color:var(--fg)}
 .posts-sm span{font-size:13px}
 .posts-sm .yeni{right:-40px;bottom:12px;width:130px;font-size:10px}
 @media (max-width:480px){.posts-sm a{flex-basis:62vw}}
+
+/* İletişim formu */
+.form{max-width:760px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
+.form label{display:block}
+.form label>span{display:block;font-size:14px;color:var(--fg55);margin-bottom:6px}
+.form .tam{grid-column:1/-1}
+.form input:not([type=checkbox]),.form textarea{box-sizing:border-box;width:100%;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:0;padding:12px 14px;font:400 16px/1.5 var(--sans)}
+.form input:focus,.form textarea:focus{outline:1px solid var(--fg);outline-offset:0;border-color:var(--fg)}
+.form textarea{resize:vertical;min-height:140px}
+.form-ipucu{margin:10px 0 0;font-size:14px;color:var(--fg30)}
+.form .onay{display:flex;gap:10px;align-items:flex-start;margin:24px 0;font-size:15px;color:var(--fg55)}
+.form .onay input{margin-top:5px;accent-color:var(--blue)}
+.form .onay a{color:var(--fg)}
+.gizli-alan{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf-turnstile{margin:0 0 24px;min-height:65px}
+.form .btn{background:transparent;cursor:pointer}
+.form .btn:hover{background:var(--fg);color:var(--bg)}
+.form .btn:disabled{opacity:.5;cursor:wait}
+.form-durum{margin:18px 0 0;min-height:1.7em}
+.form-durum.iyi{color:#8fe0a8}
+.form-durum.kotu{color:#ffb3b3}
+@media (max-width:700px){.form-grid{grid-template-columns:1fr}}

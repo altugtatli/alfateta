@@ -22,7 +22,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="stil.css?v=20261202b">
+<link rel="stylesheet" href="stil.css?v=20261202c">
 </head>
 <body>
 
@@ -48,6 +48,25 @@
     <article class="row"><h3 data-en="Afterwards">Sonrasında</h3><p data-en="We send you a short assessment report covering your situation and the first step we recommend. Let&#x27;s decide on the next steps together.">Durumunuzu ve önerdiğimiz ilk adımı kısa bir değerlendirme raporuyla size gönderiyoruz. Devamına birlikte karar verelim.</p></article>
   </div>
 </div></section>
+<section id="yazin"><div class="wrap">
+  <h2 class="notes-title" data-en="Write to us">Bize yazın</h2>
+  <form id="iletisim-formu" class="form" action="/api/iletisim" method="post" novalidate>
+    <div class="form-grid">
+      <label><span data-en="Name *">Ad soyad *</span><input name="ad" autocomplete="name" maxlength="120" required></label>
+      <label><span data-en="Company">Şirket</span><input name="sirket" autocomplete="organization" maxlength="160"></label>
+      <label><span data-en="Email">E-posta</span><input name="eposta" type="email" autocomplete="email" maxlength="200"></label>
+      <label><span data-en="Phone">Telefon</span><input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
+      <label class="tam"><span data-en="Subject">Konu</span><input name="konu" maxlength="120"></label>
+      <label class="tam"><span data-en="Message *">Mesajınız *</span><textarea name="mesaj" rows="6" maxlength="5000" required></textarea></label>
+    </div>
+    <p class="form-ipucu" data-en="Email or phone: at least one is enough.">E-posta ya da telefon: en az biri yeterli.</p>
+    <label class="gizli-alan" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="onay"><input type="checkbox" name="onay" value="evet" required><span data-en="I have read the &lt;a href=&quot;gizlilik.html&quot;&gt;privacy notice&lt;/a&gt; and agree that my information is used to get back to me.">&nbsp;<a href="gizlilik.html">Gizlilik metnini</a> okudum; bilgilerimin bana dönüş yapılması için kullanılmasını kabul ediyorum.</span></label>
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGcn1uXpr8nb9M_P" data-theme="dark"></div>
+    <button class="btn" type="submit" data-en="Send">Gönder</button>
+    <p class="form-durum" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
 <section id="faq"><div class="wrap">
   <h2 class="notes-title" data-en="Frequently asked questions">Sık sorulanlar</h2>
   <div class="faq">
@@ -71,5 +90,7 @@
 
 <footer><div class="wrap"><span>© 2026 ALFATETA</span><a href="gizlilik.html" data-en="Privacy">Gizlilik</a><span>INTELLIGENCE IN MOTION</span></div></footer>
 <script src="dil.js"></script>
+<script src="form.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
