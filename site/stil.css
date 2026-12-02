@@ -244,3 +244,11 @@ footer a:hover{color:var(--fg)}
 .post-body .post-end{margin:36px 0 0}
 .post-end .more{white-space:normal}
 @media (max-width:800px){.posts,.post{grid-template-columns:1fr}.post{gap:40px}.post figure{position:static}}
+.posts{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--fg30) transparent}
+.posts a{flex:0 0 300px;scroll-snap-align:start}
+.posts:focus-visible{outline:1px solid var(--fg);outline-offset:4px}
+.posts h3{font-size:21px;margin:16px 0 6px}
+.posts p{font-size:15px;line-height:1.55}
+@media (max-width:480px){.posts a{flex-basis:78vw}}
+.thumb{position:relative;display:block;overflow:hidden}
+.yeni{position:absolute;right:-36px;bottom:18px;width:140px;transform:rotate(-45deg);background:#c62828;color:#fff;text-align:center;font:500 12px/28px var(--sans);letter-spacing:.18em;box-shadow:0 2px 6px rgba(0,0,0,.35);pointer-events:none}
