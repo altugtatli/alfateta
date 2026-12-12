@@ -9,7 +9,7 @@
     labs.forEach(function(e){e.setAttribute('aria-label',en?e.dataset.enLabel:e.dataset.trLabel)});
     [].forEach.call(document.querySelectorAll('.stage figure'),function(f){var c=f.querySelector('figcaption');if(c)f.querySelector('img').alt=c.textContent});
     document.documentElement.lang=l;
-    document.title=en&&title!=='AlfaTeta'?h1.textContent+' · AlfaTeta':title;
+    var te=document.documentElement.getAttribute('data-en-title');document.title=en?(te||(title!=='AlfaTeta'?h1.textContent+' · AlfaTeta':title)):title;
     btn.textContent=en?'TR':'EN';
     btn.setAttribute('aria-label',en?'Türkçeye geç':'Switch to English');
     try{localStorage.setItem('lang',l)}catch(e){}

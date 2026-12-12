@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>AlfaTeta · Yansımalar</title>
+<link>https://alfateta.net/yansimalar</link>
+<atom:link href="https://alfateta.net/rss.xml" rel="self" type="application/rss+xml"/>
+<description>AlfaTeta yazıları: insan, organizasyon, teknoloji ve yapay zeka.</description>
+<language>tr</language>
+<item><title>On dördüncü kişi</title><link>https://alfateta.net/yazi-ondorduncu-kisi</link><guid>https://alfateta.net/yazi-ondorduncu-kisi</guid><pubDate>Tue, 08 Dec 2026 09:00:00 +0300</pubDate><description>Bir eğitim programının olması, ihtiyacı olan herkese yer açıldığı anlamına gelmiyor. Bu yazı WEF İşlerin Geleceği 2027 raporunda eğitime ulaşamayanlarla ilgili bulguyu, bu açığın nedenlerini ve yönetimin bakması gereken ölçüleri ele alıyor.</description></item>
+<item><title>Sistem hazır, ya insanlar?</title><link>https://alfateta.net/yazi-sistem-hazir-ya-insanlar</link><guid>https://alfateta.net/yazi-sistem-hazir-ya-insanlar</guid><pubDate>Fri, 04 Dec 2026 09:00:00 +0300</pubDate><description>Teknik kısmı biten bir dönüşümde insanların yeni sisteme alışması kendiliğinden olmuyor; bu yazı her kademeye düşenleri, sık yapılan hataları ve projenin öncesi, sırası ve sonrası için bir yol haritasını ele alıyor.</description></item>
+<item><title>Kusursuz görünen rapor</title><link>https://alfateta.net/yazi-kusursuz-gorunen-rapor</link><guid>https://alfateta.net/yazi-kusursuz-gorunen-rapor</guid><pubDate>Wed, 02 Dec 2026 09:00:00 +0300</pubDate><description>Yapay zeka çıktısında tutarlılığı doğruluk sanmak üzerine.</description></item>
+<item><title>Masada olmayan seçenek</title><link>https://alfateta.net/yazi-masada-olmayan-secenek</link><guid>https://alfateta.net/yazi-masada-olmayan-secenek</guid><pubDate>Mon, 23 Nov 2026 09:00:00 +0300</pubDate><description>Gördüğümüz seçenekler, elimizdeki seçeneklerin hepsi olmayabilir.</description></item>
+</channel></rss>
