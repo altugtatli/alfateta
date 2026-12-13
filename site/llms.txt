@@ -6,6 +6,7 @@
 - [Ana sayfa](https://alfateta.net/)
 - [Yaklaşım](https://alfateta.net/yaklasim): kimlerle ve nasıl çalıştığımız
 - [Çalışma Alanları](https://alfateta.net/calisma-alanlari): liderlik ve organizasyon, dijital dönüşüm ve yapay zeka, bilgi güvenliği ve yönetişim
+- [Hizmetler](https://alfateta.net/hizmetler): Müşteri Tarafı Proje Yönetimi, ERP Proje Kontrolü, Canlıya Geçiş Kontrolü, ERP Yol Haritası, Yazılım Seçimi: ERP, HR, CRM, IT Yönetim Ortağı, IT Sağlık Kontrolü, Yapay Zeka Kuralları, Yapay Zeka Yol Haritası, HR Organizasyonu İncelemesi, Performans Yönetimi Sistemi, Türkiye Proje Temsilciliği
 - [Biz Kimiz](https://alfateta.net/biz-kimiz): kurucunun deneyimi, ödüller, kariyer geçmişi
 - [İletişim](https://alfateta.net/iletisim): ön görüşme ve sık sorulanlar
 
