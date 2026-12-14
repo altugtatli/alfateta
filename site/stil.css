@@ -268,9 +268,6 @@ footer a:hover{color:var(--fg)}
 .form input:focus,.form textarea:focus{outline:1px solid var(--fg);outline-offset:0;border-color:var(--fg)}
 .form textarea{resize:vertical;min-height:140px}
 .form-ipucu{margin:10px 0 0;font-size:14px;color:var(--fg30)}
-.form .onay{display:flex;gap:10px;align-items:flex-start;margin:24px 0;font-size:15px;color:var(--fg55)}
-.form .onay input{margin-top:5px;accent-color:var(--blue)}
-.form .onay a{color:var(--fg)}
 .gizli-alan{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .cf-turnstile{margin:0 0 24px;min-height:65px}
 .form .btn{background:transparent;cursor:pointer}
@@ -389,6 +386,8 @@ button:focus-visible,.btn:focus-visible,select:focus-visible,.lang:focus-visible
 .canli .bilet{transform:scale(.9);filter:brightness(.78);transition:transform .35s,filter .35s;cursor:pointer}.canli .bilet.on{transform:scale(1.04);filter:none;cursor:default}
 @media (prefers-reduced-motion:reduce){.canli .bilet{transition:none}}
 @media (max-width:480px){.biletler{gap:6px}.konusma h2{font-size:24px}.bilet{padding:22px 72px 22px 20px}.bilet h3{font-size:19px}}
+.form-gizlilik{margin:12px 0 24px}.form-gizlilik a{color:var(--fg)}
+.gizlilik .row ul{margin:0;padding-left:20px}.gizlilik .row li{color:var(--fg55);margin:0 0 10px;line-height:1.65;max-width:58ch}.gizlilik .row p+p,.gizlilik .row p+ul,.gizlilik .row ul+p{margin-top:14px}.gizlilik strong{color:var(--fg);font-weight:500}
 
 /* --- hizmetler --- */
 @media (min-width:861px) and (max-width:1180px){nav{gap:18px}nav a,.side a{font-size:13px}.side{gap:12px}}

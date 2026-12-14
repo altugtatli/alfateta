@@ -23,11 +23,10 @@ export async function onRequestPost({ request, env }) {
   const telefon = oneLine(clean(f.get('telefon'), 40));
   const konu = oneLine(clean(f.get('konu'), 120));
   const mesaj = clean(f.get('mesaj'), 5000);
-  const onay = f.get('onay') === 'evet';
   const dil = f.get('dil') === 'en' ? 'en' : 'tr';
 
   const epostaGecerli = !eposta || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(eposta);
-  if (!ad || !mesaj || !onay || (!eposta && !telefon) || !epostaGecerli) return json({ ok: false, error: 'eksik' }, 400);
+  if (!ad || !mesaj || (!eposta && !telefon) || !epostaGecerli) return json({ ok: false, error: 'eksik' }, 400);
 
   // Turnstile doğrulaması
   const token = clean(f.get('cf-turnstile-response'), 4096);
