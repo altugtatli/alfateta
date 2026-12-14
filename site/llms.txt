@@ -11,6 +11,7 @@
 - [İletişim](https://alfateta.net/iletisim): ön görüşme ve sık sorulanlar
 
 ## Yazılar
+- [Orası güvenli, peki kim baktı?](https://alfateta.net/yazi-orasi-guvenli)
 - [On dördüncü kişi](https://alfateta.net/yazi-ondorduncu-kisi)
 - [Sistem hazır, ya insanlar?](https://alfateta.net/yazi-sistem-hazir-ya-insanlar)
 - [Kusursuz görünen rapor](https://alfateta.net/yazi-kusursuz-gorunen-rapor)
