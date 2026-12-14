@@ -1,6 +1,6 @@
 # AlfaTeta
 
-> AlfaTeta, şirketlere yapay zeka, ERP ve organizasyon dönüşümünde üründen bağımsız danışmanlık verir. Teknoloji kararıyla insan tarafını aynı planda buluşturur. Kurucu: Altuğ Tatlı.
+> AlfaTeta, şirketlere yapay zeka, ERP ve organizasyon dönüşümünde ihtiyaçtan yola çıkan danışmanlık verir. Teknoloji kararıyla insan tarafını aynı planda buluşturur. Kurucu: Altuğ Tatlı.
 
 ## Sayfalar
 - [Ana sayfa](https://alfateta.net/)
