@@ -331,6 +331,7 @@ dialog .more{display:inline-block;margin-top:20px}
 nav a,.side a{font-size:14px}
 footer .wrap{font-size:13px}
 .hf{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.firmalar{font-weight:600;margin:.4em 0 .8em}
 .h-founder img.hp{width:140px;height:186px;aspect-ratio:auto;flex:none;object-fit:cover;object-position:50% 20%;border-radius:50%;display:block;border:1px solid var(--line)}
 /* C1, B3, B4: ana başlık ve ön görüşme düğmeleri */
 .hero p.hero-tag{font:400 15px var(--sans);letter-spacing:.06em;color:var(--fg55);margin:18px 0 0}
